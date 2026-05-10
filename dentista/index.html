@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Innova Dental | Portafolio Profesional</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Iconos de FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Banner Superior de Promoción -->
+    <div class="top-bar">
+        <p>🎉 ¡Especial de Mayo! 50% de descuento en tu primera limpieza dental. <a href="#contacto">Ver más</a></p>
+    </div>
+
+    <!-- Navegación -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fas fa-tooth"></i> INNOVA<strong>DENTAL</strong>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#equipo">Especialistas</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <!-- Este botón activa el modal en JS -->
+            <button class="btn-cita" id="btnAbrirCita">AGENDAR CITA</button>
+        </nav>
+    </header>
+
+    <!-- Sección Hero (Principal) -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <span class="badge">Odontología de Vanguardia</span>
+            <h1>Tu sonrisa ideal con tecnología avanzada.</h1>
+            <p>Especialistas en diseño de sonrisa, ortodoncia invisible e implantes. Ofrecemos una experiencia sin dolor y resultados garantizados.</p>
+            <div class="hero-btns">
+                <button class="btn-main">NUESTROS TRATAMIENTOS</button>
+                <button class="btn-secondary"><i class="fas fa-map-marker-alt"></i> VER UBICACIÓN</button>
+            </div>
+            <div class="hero-stats">
+                <div><strong>+10k</strong><p>Pacientes</p></div>
+                <div><strong>15+</strong><p>Años de Exp.</p></div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1629909608135-ca957470656a?auto=format&fit=crop&q=80&w=600" alt="Doctor sonriendo">
+        </div>
+    </section>
+
+    <!-- Servicios (Bento Grid) -->
+    <section id="servicios" class="services">
+        <h2 class="section-title">Especialidades</h2>
+        <div class="grid-container">
+            <div class="card card-featured">
+                <i class="fas fa-magic"></i>
+                <h3>Diseño de Sonrisa</h3>
+                <p>Carillas de alta resistencia y apariencia 100% natural.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-align-center"></i>
+                <h3>Ortodoncia</h3>
+                <p>Alineadores invisibles de última generación.</p>
+            </div>
+            <div class="card card-glass">
+                <i class="fas fa-clock"></i>
+                <h3>Urgencias 24/7</h3>
+                <p>Atención inmediata para cualquier dolor o accidente.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-child"></i>
+                <h3>Odontopediatría</h3>
+                <p>Cuidado dental divertido para los más pequeños.</p>
+            </div>
+        </div>
+    </section>
+    <!-- Sección de Paquetes/Precios -->
+<section id="paquetes" class="pricing">
+    <h2 class="section-title">Planes y Paquetes</h2>
+    <p class="section-subtitle">Elige el plan que mejor se adapte a tus necesidades dentales.</p>
+    
+    <div class="pricing-grid">
+        <!-- Paquete Básico -->
+        <div class="price-card">
+            <div class="price-header">
+                <h3>Básico Familiar</h3>
+                <div class="price-amount">$49<span>/mes</span></div>
+            </div>
+            <ul class="price-features">
+                <li><i class="fas fa-check"></i> 2 Limpiezas anuales</li>
+                <li><i class="fas fa-check"></i> Diagnóstico por imagen</li>
+                <li><i class="fas fa-check"></i> 10% dto. en extracciones</li>
+                <li class="not-included"><i class="fas fa-times"></i> Ortodoncia invisible</li>
+            </ul>
+            <button class="btn-secondary">ELEGIR PLAN</button>
+        </div>
+
+        <!-- Paquete Premium (Destacado con Glassmorfismo) -->
+        <div class="price-card featured">
+            <div class="popular-tag">MÁS POPULAR</div>
+            <div class="price-header">
+                <h3>Innova Premium</h3>
+                <div class="price-amount">$99<span>/mes</span></div>
+            </div>
+            <ul class="price-features">
+                <li><i class="fas fa-check"></i> Limpiezas ilimitadas</li>
+                <li><i class="fas fa-check"></i> Blanqueamiento láser</li>
+                <li><i class="fas fa-check"></i> 30% dto. en Ortodoncia</li>
+                <li><i class="fas fa-check"></i> Seguro de emergencias</li>
+            </ul>
+            <button class="btn-main">AGENDAR AHORA</button>
+        </div>
+
+        <!-- Paquete Estético -->
+        <div class="price-card">
+            <div class="price-header">
+                <h3>Plan Estético</h3>
+                <div class="price-amount">$149<span>/mes</span></div>
+            </div>
+            <ul class="price-features">
+                <li><i class="fas fa-check"></i> Diseño de sonrisa 3D</li>
+                <li><i class="fas fa-check"></i> Carillas de porcelana</li>
+                <li><i class="fas fa-check"></i> Limpiezas VIP</li>
+                <li><i class="fas fa-check"></i> Kit de cuidado en casa</li>
+            </ul>
+            <button class="btn-secondary">ELEGIR PLAN</button>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Equipo -->
+    <section id="equipo" class="team">
+        <h2 class="section-title">Nuestro Equipo</h2>
+        <div class="team-grid">
+            <div class="team-card">
+                <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?q=80&w=200" alt="Dr. Ricardo">
+                <h4>Dr. Ricardo García</h4>
+                <p>Cirujano Maxilofacial</p>
+            </div>
+            <div class="team-card">
+                <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?q=80&w=200" alt="Dra. Ana">
+                <h4>Dra. Ana Torres</h4>
+                <p>Especialista en Ortodoncia</p>
+            </div>
+        </div>
+    </section>
+
+
+
+<!-- Sección: Contacto y Mapa -->
+<section id="contacto" class="contact">
+    <div class="contact-info">
+        <h2>¿Listo para tu nueva sonrisa?</h2>
+        <p><i class="fas fa-envelope"></i> info@innovadental.com</p>
+        <p><i class="fas fa-phone"></i> +52 555 123 4567</p>
+        <p><i class="fas fa-map-pin"></i> Av. Reforma #123, Ciudad Central</p>
+        
+        <!-- Horarios rápidos integrados -->
+        <div class="quick-hours">
+            <h4><i class="far fa-clock"></i> Horarios de Atención</h4>
+            <p>Lunes - Viernes: 9:00 AM - 7:00 PM</p>
+            <p>Sábados: 10:00 AM - 2:00 PM</p>
+        </div>
+    </div>
+    
+    <div class="map-container">
+        <!-- Mapa Interactivo de Google Maps -->
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3762.480112440361!2d-99.1674742!3d19.4326077!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTnCsDI1JzU3LjQiTiA5OcKwMTAnMDIuOSJX!5e0!3m2!1ses!2smx!4v1683750000000!5m2!1ses!2smx" 
+            width="100%" 
+            height="100%" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </div>
+</section>
+
+
+
+
+
+    <!-- Footer Completo -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-section">
+                <h3>INNOVA<strong>DENTAL</strong></h3>
+                <p>Cuidando sonrisas desde el 2015 con tecnología digital.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Contacto</h4>
+                <p><i class="fas fa-phone"></i> +52 (555) 123-4567</p>
+                <p><i class="fas fa-envelope"></i> citas@innovadental.com</p>
+            </div>
+            <div class="footer-section">
+                <h4>Redes</h4>
+                <div class="social-icons">
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-facebook"></i>
+                    <i class="fab fa-whatsapp"></i>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Innova Dental | Plantilla para fines demostrativos.
+        </div>
+    </footer>
+
+    <!-- MODAL DE AGENDAR CITA (Oculto por defecto) -->
+    <div id="modalCita" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Reserva tu Consulta</h2>
+            <form id="formCita">
+                <div class="input-group">
+                    <label>Nombre Completo</label>
+                    <input type="text" id="nombre" placeholder="Juan Pérez" required>
+                </div>
+                <div class="input-group">
+                    <label>Servicio</label>
+                    <select id="servicio">
+                        <option value="Limpieza">Limpieza Dental</option>
+                        <option value="Ortodoncia">Ortodoncia Invisible</option>
+                        <option value="Diseño">Diseño de Sonrisa</option>
+                    </select>
+                </div>
+                <div class="input-group">
+                    <label>Fecha</label>
+                    <input type="date" id="fecha" required>
+                </div>
+                <button type="submit" class="btn-main">ENVIAR SOLICITUD</button>
+            </form>
+        </div>
+    </div>
+
+    
+
+    <script src="javascript.js"></script>
+</body>
+</html>
